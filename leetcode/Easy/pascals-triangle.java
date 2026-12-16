@@ -4,7 +4,7 @@
 // Language: java
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/pascals-triangle/
-// Solved on: 2026-11-25T09:57:23.488Z
+// Solved on: 2026-12-16T08:59:12.040Z
 
 class Solution {
     public List<List<Integer>> generate(int numRows) {
